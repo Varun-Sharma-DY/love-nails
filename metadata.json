@@ -1,0 +1,6 @@
+{
+  "name": "Love Nails",
+  "description": "Luxury Nail Art & Beauty Salon in Norwich. Creative Nail Designs, Acrylics, Gel Nails, Chrome Finishes and Bespoke Nail Art in a warm, inclusive boutique space.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
